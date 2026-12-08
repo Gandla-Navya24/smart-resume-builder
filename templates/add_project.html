@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Project</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #ff512f,
+        #dd2476,
+        #6a11cb
+    );
+}
+
+.container{
+    width:550px;
+    padding:40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+    border:1px solid rgba(255,255,255,0.3);
+}
+
+.icon{
+    text-align:center;
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+h2{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+.input-box{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    color:white;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:rgba(255,255,255,0.9);
+    font-size:15px;
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+input:focus,
+textarea:focus{
+    border:2px solid #ffd54f;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(
+        135deg,
+        #00c853,
+        #64dd17
+    );
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 6px 20px rgba(0,0,0,0.3);
+}
+
+.back-btn{
+    display:block;
+    text-align:center;
+    margin-top:18px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.back-btn:hover{
+    color:#fff176;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="icon">
+        💻
+    </div>
+
+    <h2>Add Project Details</h2>
+
+    <form method="post">
+
+        <div class="input-box">
+            <label>Project Name</label>
+
+            <input
+                type="text"
+                name="project_name"
+                placeholder="Enter Project Name"
+                required>
+        </div>
+
+        <div class="input-box">
+            <label>Project Description</label>
+
+            <textarea
+                name="description"
+                placeholder="Describe your project, technologies used, and key features..."
+                required></textarea>
+        </div>
+
+        <button type="submit">
+            🚀 Save Project
+        </button>
+
+    </form>
+
+    <a href="/" class="back-btn">
+        ⬅ Back to Home
+    </a>
+
+</div>
+
+</body>
+</html>

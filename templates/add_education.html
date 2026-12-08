@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Education</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #11998e,
+        #38ef7d
+    );
+}
+
+.container{
+    width:500px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+    border:1px solid rgba(255,255,255,0.3);
+}
+
+.icon{
+    text-align:center;
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+h2{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+.input-box{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    color:white;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    font-size:15px;
+    background:rgba(255,255,255,0.9);
+}
+
+input:focus{
+    border:2px solid #ffd54f;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(
+        135deg,
+        #ff9800,
+        #ff5722
+    );
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 6px 20px rgba(0,0,0,0.3);
+}
+
+.back-btn{
+    display:block;
+    text-align:center;
+    margin-top:18px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.back-btn:hover{
+    color:#fff176;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="icon">
+        🎓
+    </div>
+
+    <h2>Add Education Details</h2>
+
+    <form method="post">
+
+        <div class="input-box">
+
+            <label>Degree</label>
+
+            <input
+                type="text"
+                name="degree"
+                placeholder="Enter Degree"
+                required>
+
+        </div>
+
+        <div class="input-box">
+
+            <label>College Name</label>
+
+            <input
+                type="text"
+                name="college"
+                placeholder="Enter College Name"
+                required>
+
+        </div>
+
+        <div class="input-box">
+
+            <label>Passing Year</label>
+
+            <input
+                type="text"
+                name="year"
+                placeholder="Enter Passing Year"
+                required>
+
+        </div>
+
+        <button type="submit">
+            📚 Save Education
+        </button>
+
+    </form>
+
+    <a href="/" class="back-btn">
+        ⬅ Back to Home
+    </a>
+
+</div>
+
+</body>
+</html>
